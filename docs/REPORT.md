@@ -4,9 +4,11 @@
 
 Sultan Aldeiro and John Kwon
 
-November 12, 2026 (revised November 22, 2026)
+November 12, 2026 (revised November 22 and November 28, 2026)
 
 Code and data: https://github.com/AldeiroSultan/COSC329-Project
+
+Presentation video (4:13): <https://youtu.be/BSUHpC3nRU4>
 
 ## 1. Project aim
 
