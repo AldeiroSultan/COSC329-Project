@@ -1,6 +1,6 @@
 # COSC 329 demo guide
 
-Suggested length: 4-5 minutes. This is a recording outline, not a claim that a recording has been completed.
+The presentation video is recorded (4:13): https://youtu.be/BSUHpC3nRU4. The outline below is the original recording plan; the final video follows the same order with a short animated intro, and its Google Calendar shot is the saved November 12 live-test screenshot.
 
 ## Before recording
 
@@ -79,8 +79,7 @@ Refresh Calendar and show that the planner block is gone. Both commands affect t
 ## Submission steps still requiring a person
 
 - Read the report and check that it reflects what you want to explain. Confirm names and any course-specific formatting, length, references, or AI-use requirements against the actual assignment instructions.
-- Record the demo; watch it once to check that text is readable and the sound is clear.
-- Commit and open the TI-00005 PR into `staging`, then wait for CI and review before merging.
-- Open the final `staging` to `main` PR and submit the report/repository/demo in the required course location.
+- Done: the demo is recorded and uploaded (https://youtu.be/BSUHpC3nRU4). Check that the link opens in a private browser window before submitting it.
+- Open the final `staging` to `main` PR and submit the video link (due Dec 2), then the report and repository (due Dec 13) in the required course location.
 
 The actual course handout was not present in the repository when this guide was prepared. The report follows the sections and branch scope in `docs/PLAN.md` and `docs/MODEL.md`; exact submission rules still need checking.

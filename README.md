@@ -2,6 +2,7 @@
 
 COSC 329 project (2-person option) — Sultan Aldeiro & John Kwon.
 Repository: https://github.com/AldeiroSultan/COSC329-Project
+Presentation video (4:13): https://youtu.be/BSUHpC3nRU4
 
 A Bayesian network estimates a student's mastery of 3 course concepts, their
 stress and their chance of passing; a utility function trading exam success
