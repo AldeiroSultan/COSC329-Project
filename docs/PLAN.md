@@ -137,6 +137,15 @@ Each spec is what "done" means. Claude reads this section when you ask it to do 
   with a designed summary card (headline, gauges, score bars).
 * `tests/test_dashboard_assets.py` (27 tests, 179 total); README, REPORT §7–8, DASHBOARD.md updated.
 
+### TI-00007 — Presentation video link (added Nov 28) · **Sultan**
+* Add the uploaded presentation video (https://youtu.be/BSUHpC3nRU4, 4:13) to the README, the
+  report (and its rebuilt PDF) and the demo guide. Docs only; no code changes.
+
+### TI-00008 — Report rewrite in our own voice (added Dec 9) · **Sultan**
+* Rewrite the prose of `docs/REPORT.md` in a plainer first-person-plural tone; every number, table
+  and figure stays the same. Add a "Plan versus what we built" table and a "Challenges we ran into"
+  section. Rebuild the PDF. Docs only; no code changes.
+
 ---
 
 ## Calendar
